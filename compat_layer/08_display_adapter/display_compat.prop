@@ -1,0 +1,7 @@
+# Display & SurfaceFlinger Compatibility Baseline for SM-S711W (r11q)
+# 1080x2340 FHD+ Dynamic AMOLED 2X, 60Hz/120Hz adaptive refresh
+ro.sf.lcd_density=450
+ro.surface_flinger.use_content_detection_for_refresh_rate=true
+ro.surface_flinger.set_idle_timer_ms=80
+ro.surface_flinger.set_touch_timer_ms=200
+debug.sf.enable_gl_backpressure=1

@@ -1,0 +1,10 @@
+# MagicOS 10 Camera Compatibility Init & Service Guard for SM-S711W (r11q)
+# Target: Keep Samsung SM8450 Camera HAL / provider on /vendor intact;
+# adapt MagicOS camera framework & permissions on /system.
+
+on post-fs-data
+    mkdir /data/vendor/camera 0770 cameraserver camera
+
+on property:sys.boot_completed=1
+    # Ensure cameraserver initializes cleanly after vendor camera provider registration
+    setprop vendor.camera.aux.packagelist com.hihonor.camera,org.codeaurora.snapcam,com.android.camera2

@@ -1,0 +1,35 @@
+{
+  "module": "02_framework_adapter",
+  "status": "Implemented but untested",
+  "target": "MagicOS 10 framework.jar / services.jar on SM-S711W (r11q) vendor",
+  "hooks": [
+    {
+      "id": "fw_display_foldable_guard",
+      "target_jar": "services.jar",
+      "purpose": "Disable HONOR foldable posture / dual-screen policy checks if donor is foldable or shares MagicOS foldable codepaths",
+      "patch_type": "smali_or_rro",
+      "requires_extracted_apk": true
+    },
+    {
+      "id": "fw_samsung_biometrics_bridge",
+      "target_jar": "services.jar",
+      "purpose": "Map standard Android AIDL IFingerprint / Samsung vendor biometric extension callbacks without crashing SystemServer",
+      "patch_type": "smali_hook",
+      "requires_extracted_apk": true
+    },
+    {
+      "id": "fw_honor_telephony_ril_bridge",
+      "target_jar": "telephony-common.jar",
+      "purpose": "Prevent HONOR RIL OEM hook crashes when talking to Samsung secril AIDL/HIDL service",
+      "patch_type": "smali_guard",
+      "requires_extracted_apk": true
+    },
+    {
+      "id": "fw_samsung_camera_extension_guard",
+      "target_jar": "framework.jar",
+      "purpose": "Ensure CameraManager / Camera2 session parameters do not reject Samsung vendor camera tags",
+      "patch_type": "framework_patch",
+      "requires_extracted_apk": true
+    }
+  ]
+}

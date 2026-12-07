@@ -1,0 +1,4 @@
+# Guarded container jars for MagicOS 10 (BKQ-AN00) on Samsung SM-S711W (r11q)
+# guards: gatekeeper pdb apexd appid15000 secims
+a0e2fef3c96c74fb3d51a8d2f8fd24c0f4db51e16d459c38016b10f85b8d08a8  services_patched.jar
+a68950721d5e7c025e35713bc95eaa24929a2acd2465aa64f45c1d7c9fb2b394  framework_patched.jar

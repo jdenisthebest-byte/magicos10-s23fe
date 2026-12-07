@@ -1,0 +1,24 @@
+# MagicOS 10 Boot Compatibility Init Overlay for Samsung Galaxy S23 FE (SM-S711W / r11q)
+# Placed in /system/etc/init/init.magicos_r11q.rc (never replaces Samsung vendor init).
+
+on early-init
+    # Preserve Samsung r11q hardware identifiers for vendor HAL initialization
+    setprop ro.product.system.model SM-S711W
+    setprop ro.product.system.device r11q
+    setprop ro.hardware qcom
+
+on init
+    # Prevent HONOR foldable or donor-specific thermal daemons from interfering with Samsung vendor thermald
+    stop horae
+    setprop persist.sys.horae.enable 0
+
+on post-fs-data
+    # Ensure standard Android/Samsung camera, radio, and sensor data dirs exist
+    mkdir /data/vendor/camera 0770 cameraserver camera
+    mkdir /data/vendor/radio 0770 radio radio
+    mkdir /data/vendor/sensors 0775 system system
+
+on boot
+    # SurfaceFlinger & HWC safe baseline for Adreno 730 + Samsung panel
+    setprop debug.sf.latch_unsignaled 1
+    setprop ro.surface_flinger.use_color_management true

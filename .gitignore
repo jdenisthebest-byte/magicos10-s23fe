@@ -1,0 +1,26 @@
+# Firmware, images, extracted vendor/donor trees, and build outputs
+/firmware/
+/out/
+/refs/
+/work/
+/tools/bin/
+
+# Patched OEM framework JARs (rebuilt from donor/host firmware by scripts)
+/container_runtime/*_patched.jar
+/container_runtime/SamsungNfcFramework.jar
+
+# Build artifacts, keys, logs, caches
+*.img
+*.img.gz
+*.apk
+*.apk.idsig
+*.keystore
+*.jks
+*.log
+__pycache__/
+*.pyc
+
+# Local tool scratch directories
+/.agents/
+/.aws/
+/.codex/

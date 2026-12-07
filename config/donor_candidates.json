@@ -1,0 +1,66 @@
+{
+  "target_device": {
+    "model": "SM-S711W",
+    "codename": "r11q",
+    "soc": "Qualcomm Snapdragon 8 Gen 1 (SM8450 / taro)",
+    "gpu": "Adreno 730",
+    "android_version": "16",
+    "form_factor": "slab",
+    "arch": "arm64-v8a"
+  },
+  "candidates": [
+    {
+      "id": "honor_magic5_pro",
+      "name": "HONOR Magic5 Pro",
+      "models": ["PGT-N19", "PGT-AN10"],
+      "soc": "Qualcomm Snapdragon 8 Gen 2 (SM8550 / kalama)",
+      "gpu": "Adreno 740",
+      "form_factor": "slab",
+      "magicos_10_android_16": true,
+      "rank": 1,
+      "reasoning": "Best overall slab-phone donor on MagicOS 10 / Android 16 with Qualcomm Snapdragon flagship architecture. Avoids foldable posture/dual-screen SystemUI & WindowManager bloat while sharing modern Qualcomm AIDL HAL patterns.",
+      "expected_adaptations": [
+        "Downgrade/keep Samsung SM8450 vendor/GPU userspace (Adreno 730) while matching Android 16 VNDK/system_ext",
+        "Strip HONOR-specific Magic5 Pro camera/TOF/telephoto framework hooks and bind Samsung r11q camera provider",
+        "Disable HONOR horae/thermal overrides in favor of Samsung thermal HAL"
+      ]
+    },
+    {
+      "id": "honor_magic_vs",
+      "name": "HONOR Magic Vs",
+      "models": ["FRI-NX9", "FRI-AN00"],
+      "soc": "Qualcomm Snapdragon 8+ Gen 1 (SM8475 / cape)",
+      "gpu": "Adreno 730",
+      "form_factor": "foldable",
+      "magicos_10_android_16": true,
+      "rank": 2,
+      "reasoning": "Closest silicon & GPU family (SM8475 / Adreno 730, direct sibling of SM8450) scheduled for MagicOS 10 / Android 16, but foldable form factor introduces dual-display, hinge-state, and WindowManager multi-display system assumptions.",
+      "expected_adaptations": [
+        "Disable foldable posture, outer/inner display switching, and taskbar extensions",
+        "Override display density and single-panel DisplayDeviceConfig"
+      ]
+    },
+    {
+      "id": "honor_200_pro",
+      "name": "HONOR 200 Pro",
+      "models": ["ELP-NX9", "ELP-AN00"],
+      "soc": "Qualcomm Snapdragon 8s Gen 3 (SM8635)",
+      "gpu": "Adreno 735",
+      "form_factor": "slab",
+      "magicos_10_android_16": true,
+      "rank": 3,
+      "reasoning": "Modern global slab device on MagicOS 10 / Android 16 with clean global GMS package availability, though two SoC generations newer than SM8450."
+    },
+    {
+      "id": "honor_magic_v2",
+      "name": "HONOR Magic V2",
+      "models": ["VER-N49", "VER-AN10"],
+      "soc": "Qualcomm Snapdragon 8 Gen 2 (SM8550)",
+      "gpu": "Adreno 740",
+      "form_factor": "foldable",
+      "magicos_10_android_16": true,
+      "rank": 4,
+      "reasoning": "Widely documented in rabits/honor-tools on update.hihonorcdn.com, good backup reference for HONOR OTA metadata structure, but foldable."
+    }
+  ]
+}

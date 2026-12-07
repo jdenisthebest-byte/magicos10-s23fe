@@ -1,0 +1,56 @@
+{
+  "project": "MagicOS 10 SM-S711W Port",
+  "target_device": {
+    "model": "SM-S711W",
+    "codename": "r11q",
+    "soc": "SM8450",
+    "android_target": "16",
+    "stock_build": "S711WVLS8FZJ5"
+  },
+  "donor_build": {
+    "model": "BKQ-AN00",
+    "magicos_version": "MagicOS_10.0.0",
+    "android_sdk": "36",
+    "build_id": "BP2A.250605.031.A2"
+  },
+  "build_artifacts": {
+    "switcher_apk": "out/MagicOS10-S23FE-Switcher.apk",
+    "switcher_apk_sha256": "ad036313e5aa6ff13b4b1ba4c9d6c5f1865d25608dbc91bb2fa0fd85e856a64f",
+    "system_ext4_img_gz": "out/MagicOS10_S23FE_r11q.img.gz",
+    "system_ext4_img_gz_bytes": 6713624590,
+    "system_ext4_img_gz_sha256": "1859bebc767d56118f8871b118fdf6a0deced9e420a83e38b54babae53b9dced",
+    "system_ext4_img": "out/MagicOS10_S23FE_r11q.img",
+    "system_ext4_img_bytes": 12213813248,
+    "system_ext4_img_sha256": "5e8c07d74b9936ab59d6bea3f50ab290ed13d7cc9aafc106c527b4c6f4cc4bf2",
+    "system_test_img": "out/magicos10_s23fe_system_test.img",
+    "system_test_img_bytes": 7999107072,
+    "system_test_img_sha256": "3b9eacec315cdb5275d0e1144b4ebcae5e2896ac59a7b2a98ba8261e419a813f",
+    "libsec_ril_patched": "out/libsec-ril.patched.so",
+    "libsec_ril_patched_sha256": "4e71c18370d4c24860de4feb490f2f26a5358bc8f128d2bb4490b29d5301e28e"
+  },
+  "subsystems": {
+    "firmware_retrieval_and_extraction": "Static validation passed",
+    "tooling_binary_parsers": "Static validation passed",
+    "tooling_elf_vintf_selinux_validators": "Static validation passed",
+    "tooling_build_prop_patcher": "Static validation passed",
+    "erofs_system_image_packaging": "Static validation passed",
+    "ext4_container_image_packaging": "Static validation passed",
+    "switcher_apk_build_and_signing": "Static validation passed",
+    "oxygenos_backup_guard": "Implemented but untested",
+    "01_boot_compat": "Static validation passed",
+    "02_framework_adapter": "Static validation passed",
+    "03_camera_adapter": "Implemented but untested",
+    "04_cellular_adapter": "Implemented but untested",
+    "05_ims_adapter": "Implemented but untested",
+    "06_wifi_adapter": "Implemented but untested",
+    "07_bluetooth_adapter": "Implemented but untested",
+    "08_display_adapter": "Implemented but untested",
+    "09_audio_adapter": "Implemented but untested",
+    "10_input_adapter": "Implemented but untested",
+    "11_gpu_adapter": "Implemented but untested",
+    "12_sensors_adapter": "Implemented but untested",
+    "13_power_adapter": "Implemented but untested"
+  },
+  "device_boot_verified": false,
+  "camera_verified_on_hardware": false
+}

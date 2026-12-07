@@ -1,0 +1,5 @@
+# Audio Compatibility Baseline for SM-S711W (r11q)
+# Keep Samsung vendor audio_policy_configuration.xml, mixer_paths, and PAL/AGM HAL.
+ro.config.media_vol_steps=25
+ro.config.vc_call_vol_steps=7
+audio.offload.min.duration.secs=30

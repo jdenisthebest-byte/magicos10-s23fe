@@ -1,0 +1,6 @@
+# Cellular / RIL Compatibility Properties for SM-S711W (Canada: XAC/BMC/RWC/TLS)
+# Samsung modem, EFS, and secril on /vendor MUST NOT be overwritten by HONOR binaries.
+ro.telephony.default_network=27,27
+telephony.lteOnCdmaDevice=0
+ro.com.android.dataroaming=false
+persist.radio.multisim.config=dsds

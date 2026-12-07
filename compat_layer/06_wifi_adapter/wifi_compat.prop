@@ -1,0 +1,5 @@
+# WiFi Compatibility Baseline for SM-S711W (r11q)
+# Regulatory domain CA (Canada) + standard Android WiFi HAL interface
+ro.boot.wificountrycode=CA
+wifi.interface=wlan0
+wifi.concurrent.interface=p2p0

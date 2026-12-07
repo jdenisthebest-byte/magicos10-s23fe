@@ -1,0 +1,4 @@
+# Sensors & Optical Fingerprint Compatibility Baseline for SM-S711W (r11q)
+# Keep Samsung vendor Sensors HAL (QTI SSC) & Biometrics Fingerprint AIDL/HIDL HAL.
+persist.vendor.sensors.enable.mag_filter=true
+ro.hardware.fingerprint=r11q

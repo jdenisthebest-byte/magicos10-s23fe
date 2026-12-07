@@ -1,0 +1,6 @@
+# Boot & System Ext Compatibility Properties for SM-S711W (r11q)
+ro.treble.enabled=true
+ro.actionable_compatible_property.enabled=true
+ro.soc.manufacturer=QTI
+ro.soc.model=SM8450
+ro.config.hw_foldable=false

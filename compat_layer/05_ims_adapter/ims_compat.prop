@@ -1,0 +1,6 @@
+# IMS / VoLTE / VoWiFi Compatibility Baseline for SM-S711W
+# Requires verification against SM-S711W XAC carrier configs and MagicOS ImsService.
+persist.dbg.ims_volte_enable=1
+persist.dbg.volte_avail_ovr=1
+persist.dbg.vt_avail_ovr=1
+persist.dbg.wfc_avail_ovr=1

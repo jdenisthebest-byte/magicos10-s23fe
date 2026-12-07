@@ -1,0 +1,4 @@
+# Power, Battery, Charging & Thermal Compatibility Baseline for SM-S711W (r11q)
+# Keep Samsung Health HAL & Thermal HAL; disable HONOR horae thermal overrides.
+persist.sys.horae.enable=0
+ro.config.hw_power_saving=true

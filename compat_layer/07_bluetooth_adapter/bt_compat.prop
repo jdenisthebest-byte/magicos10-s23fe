@@ -1,0 +1,5 @@
+# Bluetooth Compatibility Baseline for SM-S711W (r11q)
+# Disable hardware A2DP offload (SM-S711W lacks AIDL/AOSP offload alignment in guest) and disable BQR crash trigger
+persist.bluetooth.a2dp_offload.disabled=true
+ro.bluetooth.a2dp_offload.supported=false
+persist.vendor.bluetooth.bqr.event_mask=0
